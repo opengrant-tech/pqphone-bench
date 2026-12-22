@@ -1,0 +1,25 @@
+# run 1
+keygen   n=300 mean=128.0 us  median=126.9 us  p95=133.3 us  min=124.1 us  ops/s=7810
+sign     n=2000 mean=592.6 us  median=448.4 us  p95=1425.3 us  min=246.0 us  ops/s=1688
+verify   n=5000 mean=143.3 us  median=142.1 us  p95=147.7 us  min=141.6 us  ops/s=6979
+sizes: pk=1312 sk=2560 sig=2420
+# run 2
+keygen   n=300 mean=127.2 us  median=126.7 us  p95=130.6 us  min=124.0 us  ops/s=7862
+sign     n=2000 mean=584.0 us  median=448.3 us  p95=1385.2 us  min=245.9 us  ops/s=1712
+verify   n=5000 mean=143.9 us  median=143.2 us  p95=148.5 us  min=141.9 us  ops/s=6951
+sizes: pk=1312 sk=2560 sig=2420
+# run 3
+keygen   n=300 mean=127.7 us  median=126.7 us  p95=133.3 us  min=124.2 us  ops/s=7830
+sign     n=2000 mean=604.0 us  median=469.5 us  p95=1404.2 us  min=246.0 us  ops/s=1656
+verify   n=5000 mean=143.6 us  median=142.3 us  p95=150.7 us  min=141.9 us  ops/s=6966
+sizes: pk=1312 sk=2560 sig=2420
+# run 4
+keygen   n=300 mean=127.9 us  median=126.7 us  p95=133.3 us  min=123.3 us  ops/s=7818
+sign     n=2000 mean=587.1 us  median=448.3 us  p95=1376.0 us  min=246.0 us  ops/s=1703
+verify   n=5000 mean=143.5 us  median=142.2 us  p95=149.6 us  min=141.6 us  ops/s=6967
+sizes: pk=1312 sk=2560 sig=2420
+# run 5
+keygen   n=300 mean=127.6 us  median=126.5 us  p95=132.7 us  min=123.5 us  ops/s=7837
+sign     n=2000 mean=584.9 us  median=457.8 us  p95=1333.2 us  min=246.2 us  ops/s=1710
+verify   n=5000 mean=143.6 us  median=142.2 us  p95=148.5 us  min=141.8 us  ops/s=6963
+sizes: pk=1312 sk=2560 sig=2420

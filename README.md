@@ -8,6 +8,7 @@
 [![standard](https://img.shields.io/badge/FIPS%20204-ML--DSA--44-informational)](https://csrc.nist.gov/pubs/fips/204/final)
 [![device](https://img.shields.io/badge/measured%20on-Snapdragon%20732G-e35d40)](#device)
 [![raw data](https://img.shields.io/badge/raw%20data-results%2Fsustain__big.txt-lightgrey)](results/sustain_big.txt)
+[![ci](https://github.com/opengrant-tech/pqphone-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/opengrant-tech/pqphone-bench/actions/workflows/ci.yml)
 
 Solana is putting ML-DSA-44 (NIST FIPS 204) signatures on mainnet by March 2027. Every published
 benchmark so far is on Xeon servers. This repo runs the same operation — keygen, sign, verify — on the
@@ -21,6 +22,8 @@ governor fixed.
 | **sustained** (60 s) | **1,810 signs/s** · 35.7 → 46.1 °C · no throttle |
 
 Live page: <https://www.opengrant.tech/pqphone>
+
+![pqphone page](docs/screenshot.png)
 
 ---
 
@@ -51,6 +54,20 @@ ML-DSA-44 on a 2.30 GHz Cortex-A76 (reference C, gcc -O2)
   latency is a distribution. Report the median and the tail, not a single number.
 - n = 2,000 sign / 5,000 verify / 300 keygen (big); 1,000 / 3,000 / 200 (little); 20 warmup ops.
 
+### Run-to-run reproducibility — 5 independent runs
+
+| op | median range | mean of medians | stdev | spread |
+|---|---:|---:|---:|---:|
+| keygen | 126.5 – 126.9 µs | 126.7 µs | 0.14 µs | ±0.1% |
+| sign | 448.3 – 469.5 µs | 454.5 µs | 9.35 µs | ±2.1% |
+| verify | 142.1 – 143.2 µs | 142.4 µs | 0.45 µs | ±0.3% |
+
+Five consecutive runs of the same binary, same core (`cpu6`), governor `performance`, n = 2,000 sign /
+5,000 verify / 300 keygen each: `results/runs.json`, raw output `results/runs.txt`. Verify and keygen
+are stable to ~0.3%; the sign median moves ±2% because rejection sampling makes sign a distribution.
+The headline table above is the first recorded run (sign 466.2 µs); across the 5-run set sign sits at
+448–470 µs median.
+
 ## Ed25519 baseline (orlp/ed25519 reference C, same phone, big core)
 
 | op | median | ops/s |
@@ -73,6 +90,8 @@ On this device the ML-DSA-44 reference verifier (142 µs) is faster than this ed
 - mean sign time 552 µs at second 1 → 573 µs at second 60 (no throttle)
 
 ## Xeon vs. phone — verify, one operation
+
+![verify latency — phone vs Xeon](docs/xeon-gap.svg)
 
 | implementation | verify | vs. this phone |
 |---|---:|---:|

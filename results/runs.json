@@ -1,0 +1,199 @@
+{
+  "device": "moto g(40) fusion",
+  "cpu": "cpu6 Cortex-A76 @ 2.30 GHz",
+  "governor": "performance",
+  "impl": "ML-DSA-44 (Dilithium2 reference C), 200 B message",
+  "params": {
+    "sign_n": 2000,
+    "verify_n": 5000,
+    "keygen_n": 300
+  },
+  "runs": [
+    {
+      "keygen": {
+        "n": 300,
+        "mean_us": 128.0,
+        "median_us": 126.9,
+        "p95_us": 133.3,
+        "min_us": 124.1,
+        "ops_s": 7810
+      },
+      "sign": {
+        "n": 2000,
+        "mean_us": 592.6,
+        "median_us": 448.4,
+        "p95_us": 1425.3,
+        "min_us": 246.0,
+        "ops_s": 1688
+      },
+      "verify": {
+        "n": 5000,
+        "mean_us": 143.3,
+        "median_us": 142.1,
+        "p95_us": 147.7,
+        "min_us": 141.6,
+        "ops_s": 6979
+      }
+    },
+    {
+      "keygen": {
+        "n": 300,
+        "mean_us": 127.2,
+        "median_us": 126.7,
+        "p95_us": 130.6,
+        "min_us": 124.0,
+        "ops_s": 7862
+      },
+      "sign": {
+        "n": 2000,
+        "mean_us": 584.0,
+        "median_us": 448.3,
+        "p95_us": 1385.2,
+        "min_us": 245.9,
+        "ops_s": 1712
+      },
+      "verify": {
+        "n": 5000,
+        "mean_us": 143.9,
+        "median_us": 143.2,
+        "p95_us": 148.5,
+        "min_us": 141.9,
+        "ops_s": 6951
+      }
+    },
+    {
+      "keygen": {
+        "n": 300,
+        "mean_us": 127.7,
+        "median_us": 126.7,
+        "p95_us": 133.3,
+        "min_us": 124.2,
+        "ops_s": 7830
+      },
+      "sign": {
+        "n": 2000,
+        "mean_us": 604.0,
+        "median_us": 469.5,
+        "p95_us": 1404.2,
+        "min_us": 246.0,
+        "ops_s": 1656
+      },
+      "verify": {
+        "n": 5000,
+        "mean_us": 143.6,
+        "median_us": 142.3,
+        "p95_us": 150.7,
+        "min_us": 141.9,
+        "ops_s": 6966
+      }
+    },
+    {
+      "keygen": {
+        "n": 300,
+        "mean_us": 127.9,
+        "median_us": 126.7,
+        "p95_us": 133.3,
+        "min_us": 123.3,
+        "ops_s": 7818
+      },
+      "sign": {
+        "n": 2000,
+        "mean_us": 587.1,
+        "median_us": 448.3,
+        "p95_us": 1376.0,
+        "min_us": 246.0,
+        "ops_s": 1703
+      },
+      "verify": {
+        "n": 5000,
+        "mean_us": 143.5,
+        "median_us": 142.2,
+        "p95_us": 149.6,
+        "min_us": 141.6,
+        "ops_s": 6967
+      }
+    },
+    {
+      "keygen": {
+        "n": 300,
+        "mean_us": 127.6,
+        "median_us": 126.5,
+        "p95_us": 132.7,
+        "min_us": 123.5,
+        "ops_s": 7837
+      },
+      "sign": {
+        "n": 2000,
+        "mean_us": 584.9,
+        "median_us": 457.8,
+        "p95_us": 1333.2,
+        "min_us": 246.2,
+        "ops_s": 1710
+      },
+      "verify": {
+        "n": 5000,
+        "mean_us": 143.6,
+        "median_us": 142.2,
+        "p95_us": 148.5,
+        "min_us": 141.8,
+        "ops_s": 6963
+      }
+    }
+  ],
+  "summary": {
+    "keygen_median_us": {
+      "min": 126.5,
+      "max": 126.9,
+      "mean": 126.7,
+      "stdev": 0.14
+    },
+    "keygen_mean_us": {
+      "min": 127.2,
+      "max": 128.0,
+      "mean": 127.68,
+      "stdev": 0.31
+    },
+    "keygen_p95_us": {
+      "min": 130.6,
+      "max": 133.3,
+      "mean": 132.64,
+      "stdev": 1.17
+    },
+    "sign_median_us": {
+      "min": 448.3,
+      "max": 469.5,
+      "mean": 454.46,
+      "stdev": 9.35
+    },
+    "sign_mean_us": {
+      "min": 584.0,
+      "max": 604.0,
+      "mean": 590.52,
+      "stdev": 8.24
+    },
+    "sign_p95_us": {
+      "min": 1333.2,
+      "max": 1425.3,
+      "mean": 1384.78,
+      "stdev": 34.48
+    },
+    "verify_median_us": {
+      "min": 142.1,
+      "max": 143.2,
+      "mean": 142.4,
+      "stdev": 0.45
+    },
+    "verify_mean_us": {
+      "min": 143.3,
+      "max": 143.9,
+      "mean": 143.58,
+      "stdev": 0.22
+    },
+    "verify_p95_us": {
+      "min": 147.7,
+      "max": 150.7,
+      "mean": 149.0,
+      "stdev": 1.17
+    }
+  }
+}
