@@ -1,0 +1,47 @@
+{
+  "device": {
+    "model": "Motorola moto g(40) fusion",
+    "soc": "Qualcomm Snapdragon 732G (sm6150)",
+    "android": "12",
+    "ram_gb": 6,
+    "kernel": "4.14.190-perf+",
+    "compiler": "gcc 16.2.0 (Debian, aarch64) -O2"
+  },
+  "cpus": {
+    "big": "2x Cortex-A76 @ 2.30 GHz",
+    "little": "6x Cortex-A55 @ 1.80 GHz"
+  },
+  "mldsa44": {
+    "impl": "pq-crystals/dilithium Dilithium2 reference C (FIPS 204)",
+    "msg_bytes": 200,
+    "sizes": {"pk": 1312, "sk": 2560, "sig": 2420},
+    "big": {
+      "keygen_median_us": 126.3, "keygen_mean_us": 127.1, "keygen_ops_s": 7867,
+      "sign_median_us": 466.2, "sign_mean_us": 592.2, "sign_p95_us": 1363.3,
+      "sign_min_us": 245.9, "sign_ops_s": 1689,
+      "verify_median_us": 142.1, "verify_mean_us": 143.4, "verify_p95_us": 148.4, "verify_ops_s": 6973
+    },
+    "little": {
+      "keygen_median_us": 393.2, "keygen_mean_us": 405.5,
+      "sign_median_us": 1732.2, "sign_mean_us": 2225.2,
+      "verify_median_us": 465.5, "verify_mean_us": 543.2
+    }
+  },
+  "ed25519": {
+    "impl": "orlp/ed25519 reference C",
+    "msg_bytes": 200,
+    "big": {"keygen_median_us": 44.2, "sign_median_us": 47.2, "verify_median_us": 151.4}
+  },
+  "sustained_60s": {
+    "big": {
+      "ops_s_min": 1743, "ops_s_max": 1875, "ops_s_mean": 1810.2,
+      "temp_start_c": 35.7, "temp_peak_c": 46.1,
+      "mean_sign_us_start": 552.0, "mean_sign_us_end": 573.5
+    }
+  },
+  "xeon_reference": {
+    "fd_mldsa44_avx512_verify_us": 16.65,
+    "agave_pq_0_1_3_verify_us": 92.8,
+    "ed25519_dalek_verify_us": 44.15
+  }
+}
