@@ -1,3 +1,5 @@
+![pqphone-bench — ML-DSA-44 on a $150 phone](docs/banner.svg)
+
 # pqphone-bench
 
 **Post-quantum ML-DSA-44 on a $150 phone — measured, not modeled.**
@@ -70,13 +72,24 @@ On this device the ML-DSA-44 reference verifier (142 µs) is faster than this ed
 - SoC temperature 35.7 → peak 46.1 °C
 - mean sign time 552 µs at second 1 → 573 µs at second 60 (no throttle)
 
-## Xeon vs. phone — verify, single core
+## Xeon vs. phone — verify, one operation
 
 | implementation | verify | vs. this phone |
 |---|---:|---:|
 | `fd_mldsa44` (AVX-512, nykdotdev) | 16.65 µs | 8.5× faster |
 | `agave-pq` ml-dsa 0.1.3 (Xeon) | 92.8 µs | 1.5× faster |
+| `apfitzge/agave#23` two-stage recovery verify, SIMD-0782 (8 cores, p50) | 97.81 µs | 1.45× faster |
 | this phone — reference C @ A76 2.3 GHz | 142.1 µs | — |
+
+The SIMD-0782 recovery path (real FIPS 204 ML-DSA-44, 8 cores) is 97.81 µs p50 → 79,292 tx/s —
+about **1.45× faster than this phone's single core**. Same order of magnitude: a phone is a
+plausible verifier, which is what the 50 ms slot / 3-proposer debate needs.
+
+Receipts (Dec 2026): [SIMD-0781](https://github.com/solana-foundation/solana-improvement-documents/pull/781) ·
+[SIMD-0782](https://github.com/solana-foundation/solana-improvement-documents/pull/782) ·
+[apfitzge/agave#22](https://github.com/apfitzge/agave/pull/22) ·
+[apfitzge/agave#23](https://github.com/apfitzge/agave/pull/23) ·
+[pq-key-registry#71](https://github.com/solana-program/pq-key-registry/pull/71).
 
 ## Device
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="pqphone-bench — ML-DSA-44 on a $150 phone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0b0e"/><stop offset="1" stop-color="#14161c"/>
+    </linearGradient>
+    <linearGradient id="sol" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9945FF"/><stop offset="0.55" stop-color="#5ac8fa"/><stop offset="1" stop-color="#14F195"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d81f2a"/><stop offset="1" stop-color="#ff6a5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04"><path d="M0 60h1200M0 120h1200M0 180h1200M0 240h1200"/></g>
+<rect x="-180" y="0" width="140" height="300" fill="url(#sweep)" opacity="0.06"><animate attributeName="x" from="-180" to="1250" dur="5.5s" repeatCount="indefinite"/></rect>
+<g transform="translate(64,70) scale(0.42)"><g><g fill="url(#sol)"><path d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1l62.7-62.7z"/><path d="M64.6 3.8C67.1 1.4 70.4 0 73.8 0h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1L64.6 3.8z"/><path d="M333.1 120.1c-2.4-2.4-5.7-3.8-9.2-3.8H6.5c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h317.4c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z"/></g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.2s" repeatCount="indefinite"/></g></g>
+  <text x="290" y="118" fill="#fff" font-size="58" font-weight="800" font-family="Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">pqphone-bench</text>
+  <text x="290" y="156" fill="#9aa1ad" font-size="21" font-family="Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">ML-DSA-44 on a $150 phone — measured, not modeled</text>
+  <text x="290" y="212" fill="#f5f5f7" font-size="26" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">126.3 µs</text>
+  <rect x="290" y="224" width="230" height="12" rx="6" fill="#1b1e25"/>
+  <rect x="290" y="224" height="12" rx="6" fill="#3a3f4a" width="62"><animate attributeName="width" values="0;62" dur="1.3s" begin="0s" fill="freeze"/></rect>
+  <text x="290" y="262" fill="#8a8a93" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">keygen</text>
+  <text x="592" y="212" fill="#f5f5f7" font-size="26" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">466.2 µs</text>
+  <rect x="592" y="224" width="230" height="12" rx="6" fill="#1b1e25"/>
+  <rect x="592" y="224" height="12" rx="6" fill="url(#red)" width="230"><animate attributeName="width" values="0;230" dur="1.3s" begin="0s" fill="freeze"/></rect>
+  <text x="592" y="262" fill="#8a8a93" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">sign</text>
+  <text x="894" y="212" fill="#f5f5f7" font-size="26" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">142.1 µs</text>
+  <rect x="894" y="224" width="230" height="12" rx="6" fill="#1b1e25"/>
+  <rect x="894" y="224" height="12" rx="6" fill="#3a3f4a" width="70"><animate attributeName="width" values="0;70" dur="1.3s" begin="0s" fill="freeze"/></rect>
+  <text x="894" y="262" fill="#8a8a93" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">verify</text>
+  <text x="290" y="286" fill="#5c6270" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Snapdragon 732G · Cortex-A76 2.3 GHz · reference C · gcc -O2 · FIPS 204</text>
+</svg>
