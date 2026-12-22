@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these measurements, cite the repository."
+title: "pqphone-bench — ML-DSA-44 measured on a $150 Android phone"
+authors:
+  - name: opengrant
+    alias: opengrant
+type: software
+license: MIT
+version: 0.1.0
+date-released: 2026-12-22
+repository-code: https://github.com/opengrant-tech/pqphone-bench
+url: https://www.opengrant.tech/pqphone
