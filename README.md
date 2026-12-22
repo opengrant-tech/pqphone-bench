@@ -11,7 +11,7 @@
 [![ci](https://github.com/opengrant-tech/pqphone-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/opengrant-tech/pqphone-bench/actions/workflows/ci.yml)
 
 Solana's post-quantum migration (ML-DSA-44 / NIST FIPS 204, TransactionV2, SIMD-0759 / SIMD-0784)
-is coming. The benchmarks I could find all ran on server CPUs. This repo runs the same operation —
+is coming — core developers target February 2027 for PQC signatures live on mainnet (@solana, Dec 2026). The benchmarks I could find all ran on server CPUs. This repo runs the same operation —
 keygen, sign, verify — on the hardware most users actually hold: a Motorola G40 Fusion (Snapdragon
 732G), single-threaded, pinned, governor fixed.
 
