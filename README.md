@@ -10,10 +10,10 @@
 [![raw data](https://img.shields.io/badge/raw%20data-results%2Fsustain__big.txt-lightgrey)](results/sustain_big.txt)
 [![ci](https://github.com/opengrant-tech/pqphone-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/opengrant-tech/pqphone-bench/actions/workflows/ci.yml)
 
-Solana is putting ML-DSA-44 (NIST FIPS 204) signatures on mainnet by March 2027. Every published
-benchmark so far is on Xeon servers. This repo runs the same operation — keygen, sign, verify — on the
-hardware most users actually hold: a Motorola G40 Fusion (Snapdragon 732G), single-threaded, pinned,
-governor fixed.
+Solana's post-quantum migration (ML-DSA-44 / NIST FIPS 204, TransactionV2, SIMD-0759 / SIMD-0784)
+is coming. The benchmarks I could find all ran on server CPUs. This repo runs the same operation —
+keygen, sign, verify — on the hardware most users actually hold: a Motorola G40 Fusion (Snapdragon
+732G), single-threaded, pinned, governor fixed.
 
 | | |
 |---|---|
