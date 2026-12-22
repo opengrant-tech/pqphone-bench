@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: validate results.json
+        run: python3 -m json.tool results/results.json > /dev/null
+      - name: compile + smoke-run on x86
+        run: |
+          git clone --depth 1 https://github.com/pq-crystals/dilithium /tmp/dil
+          cp bench_dilithium.c bench_sustain.c /tmp/dil/ref/
+          cd /tmp/dil/ref
+          gcc -O2 -DDILITHIUM_MODE=2 -I. bench_dilithium.c sign.c ntt.c poly.c polyvec.c reduce.c \
+              rounding.c packing.c fips202.c symmetric-shake.c randombytes.c -o bench_mldsa44
+          ./bench_mldsa44 0 50 100 20
